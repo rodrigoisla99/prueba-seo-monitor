@@ -3121,3 +3121,11 @@ Cambio detectado - 2026-11-30 22:13:59.749562 UTC
    - }
    - #container {
    -         display: inline-block;
+
+============================================================
+Cambio detectado - 2026-12-03 11:07:04.844992 UTC
+🟢 Líneas agregadas:
+   + <?xml version="1.0" encoding="UTF-8"?><?xml-stylesheet type="text/css" href="//besmart.company/wp-content/plugins/wordpress-seo/css/main-sitemap.css"?>
+   + <sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+🔴 Líneas eliminadas:
+   - <?xml version="1.0" encoding="UTF-8"?><sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
