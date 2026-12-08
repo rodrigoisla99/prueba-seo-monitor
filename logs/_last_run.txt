@@ -1,11 +1,4 @@
-Resumen de cambios - 2026-12-07 22:40:04.637858 UTC
+Resumen de cambios - 2026-12-08 21:14:42.100042 UTC
 ============================================================
 
-[2026-12-07 22:39:57.601460 UTC] Loan (loansoftware.net)
-🟢 Líneas agregadas:
-   + 		<lastmod>2026-12-06T22:40:02+00:00</lastmod>
-🔴 Líneas eliminadas:
-   - 		<lastmod>2026-11-10T03:02:09+00:00</lastmod>
-
-----------------------------------------
-
+No se detectaron cambios en ningún sitio.
