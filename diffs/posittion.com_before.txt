@@ -11,7 +11,8 @@ Sitemap: https://www.posittion.com/sitemap_index.xml
 ### SITEMAPS ###
 
 # https://www.posittion.com/sitemap_index.xml
-<?xml version="1.0" encoding="UTF-8"?><sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<?xml version="1.0" encoding="UTF-8"?><?xml-stylesheet type="text/css" href="//www.posittion.com/wp-content/plugins/wordpress-seo/css/main-sitemap.css"?>
+<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 	<sitemap>
 		<loc>https://www.posittion.com/post-sitemap.xml</loc>
 		<lastmod>2026-12-02T15:07:30+00:00</lastmod>
