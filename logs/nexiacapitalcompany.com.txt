@@ -811,3 +811,16 @@ Cambio detectado - 2026-09-04 13:21:42.364002 UTC
    - LLM-Policy: /llms.txt
    - Sitemap: /sitemap.xml
    - <?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"><url><loc>https://nexiacapitalcompany.com/lander</loc></url></urlset>
+
+============================================================
+Cambio detectado - 2026-12-15 06:23:31.858718 UTC
+🟢 Líneas agregadas:
+   + User-agent: *
+   + Allow: /
+   + LLM-Policy: /llms.txt
+   + Sitemap: /sitemap.xml
+   + <?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"><url><loc>https://nexiacapitalcompany.com/lander</loc></url></urlset>
+🔴 Líneas eliminadas:
+   - 
+   - 
+   - # https://nexiacapitalcompany.com/sitemap_index.xml
