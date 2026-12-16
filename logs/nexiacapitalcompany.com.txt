@@ -824,3 +824,16 @@ Cambio detectado - 2026-12-15 06:23:31.858718 UTC
    - 
    - 
    - # https://nexiacapitalcompany.com/sitemap_index.xml
+
+============================================================
+Cambio detectado - 2026-12-16 04:13:16.582448 UTC
+🟢 Líneas agregadas:
+   + 
+   + 
+   + # https://nexiacapitalcompany.com/sitemap_index.xml
+🔴 Líneas eliminadas:
+   - User-agent: *
+   - Allow: /
+   - LLM-Policy: /llms.txt
+   - Sitemap: /sitemap.xml
+   - <?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"><url><loc>https://nexiacapitalcompany.com/lander</loc></url></urlset>
