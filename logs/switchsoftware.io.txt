@@ -556,3 +556,10 @@ Cambio detectado - 2026-12-17 15:41:31.699235 UTC
 🔴 Líneas eliminadas:
    -         <lastmod>2026-12-16T19:21:03.653Z</lastmod>
    -         <lastmod>2026-12-16T14:46:11.579Z</lastmod>
+
+============================================================
+Cambio detectado - 2026-12-18 15:40:31.665065 UTC
+🟢 Líneas agregadas:
+   +         <lastmod>2026-12-18T13:25:04.977Z</lastmod>
+🔴 Líneas eliminadas:
+   -         <lastmod>2026-12-16T20:22:11.256Z</lastmod>
