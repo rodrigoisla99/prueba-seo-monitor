@@ -1,4 +1,25 @@
-Resumen de cambios - 2026-12-29 17:01:18.304734 UTC
+Resumen de cambios - 2026-12-30 19:12:14.905838 UTC
 ============================================================
 
-No se detectaron cambios en ningún sitio.
+[2026-12-30 19:12:07.792699 UTC] Switch (switchsoftware.io)
+🟢 Líneas agregadas:
+   +         <lastmod>2026-12-30T13:24:37.366Z</lastmod>
+   +         <lastmod>2026-12-30T13:30:22.063Z</lastmod>
+   +         <loc>https://www.switchsoftware.io/case-studies/montecon-online-redesign</loc>
+   +         <lastmod>2026-12-30T13:31:52.139Z</lastmod>
+   +     </url>
+   +     <url>
+🔴 Líneas eliminadas:
+   -         <lastmod>2026-12-18T13:25:04.977Z</lastmod>
+   -         <lastmod>2026-12-16T17:04:33.365Z</lastmod>
+
+----------------------------------------
+
+[2026-12-30 19:12:09.550118 UTC] Loan (loansoftware.net)
+🟢 Líneas agregadas:
+   + 		<lastmod>2026-12-30T17:43:36+00:00</lastmod>
+🔴 Líneas eliminadas:
+   - 		<lastmod>2026-12-09T03:44:06+00:00</lastmod>
+
+----------------------------------------
+

@@ -563,3 +563,16 @@ Cambio detectado - 2026-12-18 15:40:31.665065 UTC
    +         <lastmod>2026-12-18T13:25:04.977Z</lastmod>
 🔴 Líneas eliminadas:
    -         <lastmod>2026-12-16T20:22:11.256Z</lastmod>
+
+============================================================
+Cambio detectado - 2026-12-30 19:12:07.792668 UTC
+🟢 Líneas agregadas:
+   +         <lastmod>2026-12-30T13:24:37.366Z</lastmod>
+   +         <lastmod>2026-12-30T13:30:22.063Z</lastmod>
+   +         <loc>https://www.switchsoftware.io/case-studies/montecon-online-redesign</loc>
+   +         <lastmod>2026-12-30T13:31:52.139Z</lastmod>
+   +     </url>
+   +     <url>
+🔴 Líneas eliminadas:
+   -         <lastmod>2026-12-18T13:25:04.977Z</lastmod>
+   -         <lastmod>2026-12-16T17:04:33.365Z</lastmod>

@@ -32,7 +32,7 @@ Sitemap: https://www.switchsoftware.io/sitemap.xml
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
     <url>
         <loc>https://www.switchsoftware.io</loc>
-        <lastmod>2026-12-18T13:25:04.977Z</lastmod>
+        <lastmod>2026-12-30T13:24:37.366Z</lastmod>
     </url>
     <url>
         <loc>https://www.switchsoftware.io/blog</loc>
@@ -52,7 +52,7 @@ Sitemap: https://www.switchsoftware.io/sitemap.xml
     </url>
     <url>
         <loc>https://www.switchsoftware.io/careers</loc>
-        <lastmod>2026-12-16T17:04:33.365Z</lastmod>
+        <lastmod>2026-12-30T13:30:22.063Z</lastmod>
     </url>
     <url>
         <loc>https://www.switchsoftware.io/privacy-policy</loc>
@@ -785,6 +785,10 @@ Sitemap: https://www.switchsoftware.io/sitemap.xml
     <url>
         <loc>https://www.switchsoftware.io/case-studies/mobile-phone-retailer</loc>
         <lastmod>2026-11-11T11:44:54.775Z</lastmod>
+    </url>
+    <url>
+        <loc>https://www.switchsoftware.io/case-studies/montecon-online-redesign</loc>
+        <lastmod>2026-12-30T13:31:52.139Z</lastmod>
     </url>
     <url>
         <loc>https://www.switchsoftware.io/case-studies/ta-ta-suppliers-portal</loc>
